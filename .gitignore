@@ -66,3 +66,7 @@ audits/scripts/out/
 audits/v2/scripts/out/
 
 scripts/__pycache__/
+
+# docs scraper
+docsGetter.py
+docs/

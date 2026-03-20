@@ -1,0 +1,7 @@
+language: solidity
+build_targets:
+  - .
+installation_script: "git submodule update --init --recursive && FOUNDRY_PROFILE=core forge build && FOUNDRY_PROFILE=vaults forge build"
+run_test_command: "FOUNDRY_PROFILE=core forge test --match-contract PoCTest -vvv"
+developer_note: ""
+blocking_error: ""
